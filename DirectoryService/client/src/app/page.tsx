@@ -11,9 +11,9 @@ export default function Home() {
                     <p className="max-w-md text-lg leading-8">
                         Тут будут разделы
                     </p>
-                    <main className="p-10">
+                    <div className="p-10">
                         <Todo />
-                    </main>
+                    </div>
                 </div>
             </main>
         </div>

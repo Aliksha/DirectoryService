@@ -39,6 +39,7 @@ export default function Todo() {
             </div>
 
             <div className="space-y-3">
+                {todos.length === 0 && <p className="text-sm text-muted-foreground">no tasks</p>}
                 {todos.map((todo) => (
                     <Card key={todo.id}>
                         <CardHeader>
